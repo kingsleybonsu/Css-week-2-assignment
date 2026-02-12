@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codetrain Registration Form</title>
+    <link rel="stylesheet" href="registration-form.css" />
+  </head>
+  <body>
+    <!-- Registration form -->
+    <form action="">
+      <div class="form-container">
+        <div class="large-box">
+          <div class="content">
+            <h1>Codetrain Registration Form</h1>
+            <p class="paragraph">
+              There are 3 steps in our application process. Firstly, fill out
+              this enrolment form, and then <br />
+              our admissions team will reach out to you to find out if you are a
+              good fit for the program. <br />
+              If you make it through, we will assist you to get started on the
+              admissions process.
+            </p>
+            <a href="ss">Sign in to Google</a> to save your progress.<a
+              href="lld"
+              >Learn more</a
+            >
+            <p id="red-text">
+              <span id="asterisk">*</span>Indicates required question
+            </p>
+          </div>
+        </div>
+
+        <div class="small-box">
+          <div class="label-and-input">
+            <label for="fullname"
+              >Full Name <span class="asterisk">*</span></label
+            >
+            <br />
+            <div class="input-styling">
+              <input
+                type="text"
+                name="fullname"
+                id="fullname"
+                placeholder="Your answer"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="small-box">
+          <div class="label-and-input">
+            <label for="phone-number"
+              >Phone Number <span class="asterisk">*</span></label
+            >
+            <br />
+            <div class="input-styling">
+              <input
+                type="number"
+                name="phone-number"
+                id="phone-number"
+                placeholder="Your answer"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="next-of-kin-box">
+          <div class="label-and-input">
+            <label for="next-of-kin">Phone number of next of kin</label>
+            <p>
+              Phone number of someone we can reach out to in case your phone is
+              off or not reachable. Eg, your parent, guardian or sibling, or
+              spouse
+            </p>
+            <div class="input-styling">
+              <input
+                type="number"
+                name="next-of-kin"
+                id="next-of-kin"
+                placeholder="Your answer"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="fees-box">
+          <div class="label-and-input">
+            <label for="codetrain-fees"
+              >Can you pay 60% or more of the full Codetrain fees (GHS6000)
+              <span class="asterisk">*</span></label
+            >
+            <br />
+            <div class="radio-styling">
+              <input type="radio" name="codetrain-fees" value="Yes" />Yes
+              <br /><br />
+              <input type="radio" name="codetrain-fees" value="No" />No
+            </div>
+          </div>
+        </div>
+
+        <div class="payee-box">
+          <div class="label-and-input">
+            <label for="payee"
+              >Please indicate who is going to pay your fees
+              <span class="asterisk">*</span></label
+            >
+            <br />
+            <div class="radio-styling">
+              <input type="radio" name="payee" value="Yourself" />Yourself
+              <br /><br />
+              <input type="radio" name="payee" value="Parent / Sponsor" />Parent
+              / Sponsor <br /><br />
+              <input
+                type="radio"
+                name="payee"
+                value="Organization"
+              />Organization
+            </div>
+          </div>
+        </div>
+
+        <div class="small-box">
+          <div class="label-and-input">
+            <label for="location">Location</label>
+            <br />
+            <div class="input-styling">
+              <input
+                type="text"
+                name="location"
+                id="location"
+                class="input-styling"
+                placeholder="Your answer"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="small-box">
+          <div class="label-and-input">
+            <label for="current-or-previous-school"
+              >Current or previous school</label
+            >
+            <br />
+            <div class="input-styling">
+              <input
+                type="text"
+                name="current-or-previous-school"
+                id="current-or-previous-school"
+                class="input-styling"
+                placeholder="Your answer"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="small-box">
+          <div class="label-and-input">
+            <label for="why-codetrain">Why do you want to join Codetrain</label>
+            <span class="asterisk">*</span>
+            <br />
+            <div class="input-styling">
+              <input
+                type="text"
+                name="why-codetrain"
+                id="why-codetrain"
+                class="input-styling"
+                placeholder="Your answer"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="small-box">
+          <div class="label-and-input">
+            <label for="means-of-hearing-about-codetrain"
+              >How did you hear about Codetrain?
+              <span class="asterisk">*</span></label
+            >
+            <br />
+            <div class="input-styling">
+              <input
+                type="text"
+                name="means-of-hearing-about-codetrain"
+                id="means-of-hearing-about-codetrain"
+                class="input-styling"
+                placeholder="Your answer"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="button">
+          <input type="button" value="Submit" />
+          <span><button type="reset">Clear form</button></span>
+        </div>
+      </div>
+    </form>
+  </body>
+</html>
